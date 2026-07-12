@@ -3,255 +3,1407 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Jabulani Express — Authentic phones in Computer Village, Ikeja</title>
         <meta
             name="description"
-            content="Jabulani Express sells authentic new and UK-used iPhone, Samsung and Pixel devices at 2A Olaide Tomori Street, Computer Village, Ikeja. Trade in your old phone with ReLife."
+            content="Swap your phone in Lagos the smart way. Jabulani Express — authentic smartphones, laptops and accessories in Computer Village, Ikeja, with instant phone swap estimates through ReLife."
         />
-        <link rel="icon" href="/favicon.ico" sizes="48x48" />
-        <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <link rel="canonical" href="https://jabulaniexpress.com/" />
-        <meta property="og:title" content="Jabulani Express — Authentic devices. Transparent value." />
-        <meta
-            property="og:description"
-            content="Authentic new and UK-used iPhone, Samsung and Pixel devices in Computer Village, Ikeja. Trade in your old phone with ReLife."
-        />
-        <meta property="og:url" content="https://jabulaniexpress.com/" />
-        <meta property="og:type" content="website" />
+        <title>
+            Jabulani Express — Swap, Buy &amp; Upgrade Phones in Computer
+            Village, Ikeja
+        </title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Sora:wght@400;600;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Archivo:wght@700;800;900&display=swap"
             rel="stylesheet"
         />
-        <link rel="stylesheet" href="/src/style.css" />
+        <link rel="canonical" href="https://jabulaniexpress.com/" />
+        <meta name="theme-color" content="#CA2A1E" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://jabulaniexpress.com/" />
+        <meta
+            property="og:title"
+            content="Jabulani Express — Swap Your Phone the Smart Way"
+        />
+        <meta
+            property="og:description"
+            content="Authentic smartphones, laptops and accessories in Computer Village, Ikeja — plus instant trade-in estimates through ReLife."
+        />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:site" content="@shop_jabulaniE" />
+        <link rel="icon" href="/favicon.ico" sizes="48x48" />
+        <link
+            rel="icon"
+            href="/icon-192.png"
+            type="image/png"
+            sizes="192x192"
+        />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ElectronicsStore",
+                "name": "Jabulani Express",
+                "url": "https://jabulaniexpress.com",
+                "telephone": "+2348149166290",
+                "slogan": "Powered by Innovation, Driven by Values",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "2A Olaide Tomori Street, Computer Village",
+                    "addressLocality": "Ikeja",
+                    "addressRegion": "Lagos",
+                    "addressCountry": "NG"
+                },
+                "sameAs": [
+                    "https://instagram.com/jabulani_express",
+                    "https://x.com/shop_jabulaniE",
+                    "https://tiktok.com/@jabulaniexpress"
+                ]
+            }
+        </script>
+        <style>
+            :root {
+                --red: #ca2a1e;
+                --red-dark: #a32017;
+                --ink: #0b0b0b;
+                --muted: #686868;
+                --soft: #f5f5f3;
+                --line: #e8e8e5;
+                --white: #fff;
+                --green: #25d366;
+                --shadow: 0 28px 80px rgba(0, 0, 0, 0.12);
+            }
+            * {
+                box-sizing: border-box;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                margin: 0;
+                font-family: "Sora", Arial, sans-serif;
+                color: var(--ink);
+                background: #fff;
+            }
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+            .shell {
+                width: min(1200px, calc(100% - 40px));
+                margin: auto;
+            }
+            .announcement {
+                background: #0b0b0b;
+                color: #fff;
+                font-size: 12px;
+            }
+            .announcement .shell {
+                min-height: 36px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+            }
+            .announcement span:last-child {
+                color: #a9a9a9;
+            }
+            .nav {
+                position: sticky;
+                top: 0;
+                z-index: 50;
+                background: rgba(255, 255, 255, 0.92);
+                backdrop-filter: blur(18px);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            }
+            .nav-inner {
+                min-height: 82px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 26px;
+            }
+            .logo img {
+                width: 215px;
+                height: auto;
+                display: block;
+            }
+            .links {
+                display: flex;
+                gap: 28px;
+                align-items: center;
+                font-size: 13px;
+                font-weight: 600;
+            }
+            .links a:hover {
+                color: var(--red);
+            }
+            .actions {
+                display: flex;
+                gap: 10px;
+                align-items: center;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                min-height: 48px;
+                padding: 0 20px;
+                border-radius: 999px;
+                font-weight: 700;
+                font-size: 13px;
+                border: 1px solid transparent;
+                transition: 0.2s ease;
+            }
+            .btn:hover {
+                transform: translateY(-2px);
+            }
+            .btn-primary {
+                background: var(--red);
+                color: #fff;
+                box-shadow: 0 14px 30px rgba(202, 42, 30, 0.22);
+            }
+            .btn-primary:hover {
+                background: var(--red-dark);
+            }
+            .btn-ghost {
+                border-color: #dcdcd8;
+                background: #fff;
+                color: var(--ink);
+            }
+            .hero {
+                position: relative;
+                overflow: hidden;
+                background:
+                    radial-gradient(
+                        circle at 84% 12%,
+                        rgba(202, 42, 30, 0.14),
+                        transparent 25%
+                    ),
+                    linear-gradient(180deg, #fff 0%, #fbfbfa 100%);
+            }
+            .hero:after {
+                content: "";
+                position: absolute;
+                width: 600px;
+                height: 600px;
+                border-radius: 50%;
+                right: -280px;
+                bottom: -330px;
+                background: rgba(202, 42, 30, 0.05);
+            }
+            .hero-grid {
+                min-height: 680px;
+                display: grid;
+                grid-template-columns: 1.05fr 0.95fr;
+                align-items: center;
+                gap: 72px;
+                padding: 84px 0 72px;
+            }
+            .eyebrow {
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                color: var(--red);
+                font-family: "Archivo", sans-serif;
+                font-size: 11px;
+                font-weight: 800;
+                letter-spacing: 0.17em;
+                text-transform: uppercase;
+            }
+            .eyebrow:before {
+                content: "";
+                width: 28px;
+                height: 3px;
+                background: currentColor;
+                border-radius: 9px;
+            }
+            h1,
+            h2,
+            h3 {
+                font-family: "Archivo", sans-serif;
+            }
+            h1 {
+                font-size: clamp(52px, 6.4vw, 86px);
+                line-height: 0.94;
+                letter-spacing: -0.065em;
+                margin: 20px 0;
+            }
+            h1 span {
+                color: var(--red);
+            }
+            .hero-copy > p {
+                max-width: 620px;
+                font-size: 18px;
+                line-height: 1.7;
+                color: var(--muted);
+                margin: 0;
+            }
+            .hero-actions {
+                display: flex;
+                gap: 12px;
+                flex-wrap: wrap;
+                margin-top: 30px;
+            }
+            .hero-proof {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1px;
+                margin-top: 36px;
+                border: 1px solid var(--line);
+                border-radius: 18px;
+                overflow: hidden;
+                background: var(--line);
+            }
+            .hero-proof div {
+                padding: 18px;
+                background: #fff;
+            }
+            .hero-proof strong,
+            .hero-proof span {
+                display: block;
+            }
+            .hero-proof strong {
+                font-size: 13px;
+            }
+            .hero-proof span {
+                margin-top: 5px;
+                color: var(--muted);
+                font-size: 10px;
+                line-height: 1.5;
+            }
+            .visual {
+                position: relative;
+                min-height: 500px;
+            }
+            .orb {
+                position: absolute;
+                width: 420px;
+                height: 420px;
+                border-radius: 50%;
+                right: 0;
+                top: 34px;
+                background: linear-gradient(145deg, #e8402f, #8f1b12);
+                box-shadow: 0 40px 90px rgba(143, 27, 18, 0.25);
+            }
+            .phone {
+                position: absolute;
+                right: 55px;
+                top: 15px;
+                width: 248px;
+                height: 490px;
+                border-radius: 46px;
+                background: #0b0b0b;
+                padding: 8px;
+                transform: rotate(7deg);
+                box-shadow: 0 35px 90px rgba(0, 0, 0, 0.3);
+                z-index: 3;
+            }
+            .phone:before {
+                content: "";
+                position: absolute;
+                top: 16px;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 82px;
+                height: 22px;
+                border-radius: 999px;
+                background: #050505;
+                z-index: 5;
+            }
+            .phone-screen {
+                height: 100%;
+                border-radius: 38px;
+                padding: 28px 22px;
+                display: flex;
+                flex-direction: column;
+                background: #fff;
+            }
+            .mini-brand {
+                font-size: 9px;
+                color: var(--red);
+                font-weight: 800;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                margin-top: 18px;
+            }
+            .device-name {
+                font: 800 21px "Archivo";
+                margin-top: 16px;
+            }
+            .device-sub {
+                color: #888;
+                font-size: 11px;
+                margin-top: 5px;
+            }
+            .conditions {
+                display: flex;
+                gap: 8px;
+                margin-top: 26px;
+            }
+            .conditions span {
+                padding: 10px 14px;
+                border: 1px solid #ddd;
+                border-radius: 999px;
+                font-size: 10px;
+            }
+            .conditions .active {
+                background: var(--red);
+                color: #fff;
+                border-color: var(--red);
+            }
+            .fault {
+                margin-top: 14px;
+                border: 1px solid #e1e1de;
+                border-radius: 999px;
+                padding: 12px;
+                text-align: center;
+                font-size: 10px;
+                color: #666;
+            }
+            .estimate {
+                margin-top: auto;
+                border-top: 1px solid #e5e5e2;
+                padding-top: 18px;
+            }
+            .estimate small {
+                display: block;
+                color: #777;
+                font-size: 9px;
+                letter-spacing: 0.15em;
+                text-transform: uppercase;
+            }
+            .estimate strong {
+                display: block;
+                color: var(--red);
+                font: 800 36px "Archivo";
+                margin-top: 6px;
+            }
+            .estimate span {
+                display: block;
+                color: #888;
+                font-size: 9px;
+                margin-top: 2px;
+            }
+            .phone-cta {
+                margin-top: 16px;
+                background: #0b0b0b;
+                color: #fff;
+                padding: 15px;
+                border-radius: 999px;
+                text-align: center;
+                font-weight: 700;
+                font-size: 11px;
+            }
+            .badge {
+                position: absolute;
+                left: 35px;
+                bottom: 35px;
+                z-index: 4;
+                background: #0b0b0b;
+                color: #fff;
+                border-radius: 16px;
+                padding: 16px 18px;
+                box-shadow: var(--shadow);
+                transform: rotate(-4deg);
+            }
+            .badge small,
+            .badge strong {
+                display: block;
+            }
+            .badge small {
+                font-size: 8px;
+                letter-spacing: 0.15em;
+                color: #999;
+            }
+            .badge strong {
+                margin-top: 5px;
+                font: 800 15px "Archivo";
+            }
+            .stats {
+                border-top: 1px solid var(--line);
+                border-bottom: 1px solid var(--line);
+            }
+            .stats-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .stat {
+                padding: 28px;
+                text-align: center;
+                border-right: 1px solid var(--line);
+            }
+            .stat:last-child {
+                border-right: 0;
+            }
+            .stat strong {
+                display: block;
+                font: 800 28px "Archivo";
+                color: var(--red);
+            }
+            .stat span {
+                display: block;
+                color: var(--muted);
+                font-size: 11px;
+                margin-top: 4px;
+            }
+            section {
+                padding: 96px 0;
+            }
+            .section-head {
+                display: flex;
+                align-items: end;
+                justify-content: space-between;
+                gap: 40px;
+                margin-bottom: 36px;
+            }
+            .section-head h2 {
+                max-width: 760px;
+                font-size: clamp(38px, 5vw, 60px);
+                line-height: 0.98;
+                letter-spacing: -0.055em;
+                margin: 12px 0 0;
+            }
+            .section-head p {
+                max-width: 430px;
+                color: var(--muted);
+                line-height: 1.7;
+                font-size: 14px;
+                margin: 0;
+            }
+            .products {
+                background: var(--soft);
+            }
+            .product-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 16px;
+            }
+            .card {
+                min-height: 320px;
+                border: 1px solid var(--line);
+                border-radius: 24px;
+                background: #fff;
+                padding: 24px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                transition: 0.22s ease;
+            }
+            .card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 24px 60px rgba(0, 0, 0, 0.08);
+            }
+            .icon {
+                width: 58px;
+                height: 58px;
+                border-radius: 17px;
+                background: #fff2f1;
+                color: var(--red);
+                display: grid;
+                place-items: center;
+                font: 800 22px "Archivo";
+            }
+            .card h3 {
+                font-size: 22px;
+                margin: 0 0 8px;
+                letter-spacing: -0.03em;
+            }
+            .card p {
+                color: var(--muted);
+                font-size: 12px;
+                line-height: 1.6;
+                margin: 0;
+            }
+            .card a {
+                display: inline-block;
+                margin-top: 18px;
+                color: var(--red);
+                font-weight: 700;
+                font-size: 12px;
+            }
+            .relife-panel {
+                overflow: hidden;
+                display: grid;
+                grid-template-columns: 1fr 0.9fr;
+                gap: 70px;
+                align-items: center;
+                padding: 62px;
+                border-radius: 32px;
+                color: #fff;
+                background:
+                    radial-gradient(
+                        circle at 94% 0,
+                        rgba(255, 255, 255, 0.18),
+                        transparent 26%
+                    ),
+                    linear-gradient(145deg, #e8402f, #a20803 60%, #650401);
+                box-shadow: 0 32px 80px rgba(155, 7, 2, 0.24);
+            }
+            .relife-panel h2 {
+                font-size: clamp(42px, 5vw, 64px);
+                line-height: 0.98;
+                letter-spacing: -0.06em;
+                margin: 14px 0 18px;
+            }
+            .relife-panel p {
+                color: rgba(255, 255, 255, 0.78);
+                font-size: 15px;
+                line-height: 1.75;
+                margin: 0;
+            }
+            .relife-panel .btn {
+                margin-top: 28px;
+                background: #fff;
+                color: var(--red);
+            }
+            .calc-card {
+                padding: 22px;
+                border-radius: 22px;
+                background: rgba(0, 0, 0, 0.23);
+                border: 1px solid rgba(255, 255, 255, 0.18);
+                backdrop-filter: blur(10px);
+            }
+            .calc-head {
+                display: flex;
+                justify-content: space-between;
+                font-size: 11px;
+                margin-bottom: 16px;
+            }
+            .calc-row {
+                padding: 14px;
+                border-radius: 12px;
+                background: rgba(255, 255, 255, 0.11);
+                margin-bottom: 10px;
+            }
+            .calc-row span {
+                display: block;
+                color: rgba(255, 255, 255, 0.63);
+                font-size: 9px;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+            }
+            .calc-row strong {
+                display: block;
+                margin-top: 5px;
+                font-size: 13px;
+            }
+            .calc-result {
+                padding: 20px;
+                border-radius: 16px;
+                background: #fff;
+                color: var(--ink);
+                margin-top: 14px;
+            }
+            .calc-result small {
+                color: #777;
+            }
+            .calc-result strong {
+                display: block;
+                color: var(--red);
+                font: 800 34px "Archivo";
+                margin-top: 5px;
+            }
+            .why-grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 14px;
+            }
+            .why {
+                padding: 25px;
+                border: 1px solid var(--line);
+                border-radius: 20px;
+            }
+            .why span {
+                width: 38px;
+                height: 38px;
+                border-radius: 50%;
+                background: #0b0b0b;
+                color: #fff;
+                display: grid;
+                place-items: center;
+                font-weight: 800;
+                font-size: 11px;
+            }
+            .why h3 {
+                font-size: 18px;
+                margin: 20px 0 8px;
+            }
+            .why p {
+                font-size: 11px;
+                line-height: 1.65;
+                color: var(--muted);
+                margin: 0;
+            }
+            .dark {
+                background: #0b0b0b;
+                color: #fff;
+            }
+            .dark .section-head p {
+                color: #aaa;
+            }
+            .steps {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 12px;
+            }
+            .step {
+                padding: 24px;
+                min-height: 235px;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                border-radius: 20px;
+                background: rgba(255, 255, 255, 0.04);
+            }
+            .step .n {
+                color: var(--red);
+                font: 800 12px "Archivo";
+            }
+            .step h3 {
+                font-size: 21px;
+                margin: 54px 0 10px;
+            }
+            .step p {
+                color: #aaa;
+                font-size: 11px;
+                line-height: 1.65;
+            }
+            .cta {
+                padding-top: 72px;
+            }
+            .cta-box {
+                display: grid;
+                grid-template-columns: 1fr auto;
+                gap: 32px;
+                align-items: center;
+                padding: 46px;
+                border-radius: 26px;
+                background: #111;
+                color: #fff;
+            }
+            .cta-box h2 {
+                font-size: 42px;
+                letter-spacing: -0.05em;
+                margin: 0 0 8px;
+            }
+            .cta-box p {
+                color: #aaa;
+                margin: 0;
+                font-size: 13px;
+            }
+            footer {
+                padding: 54px 0 28px;
+                border-top: 1px solid var(--line);
+            }
+            .footer-grid {
+                display: grid;
+                grid-template-columns: 1.2fr 0.7fr 0.7fr 1fr;
+                gap: 42px;
+            }
+            .footer-logo img {
+                width: 200px;
+            }
+            .footer-logo p {
+                max-width: 350px;
+                color: var(--muted);
+                font-size: 11px;
+                line-height: 1.7;
+                margin-top: 18px;
+            }
+            .fcol strong {
+                display: block;
+                font-size: 12px;
+                margin-bottom: 14px;
+            }
+            .fcol a,
+            .fcol span {
+                display: block;
+                color: var(--muted);
+                font-size: 11px;
+                margin: 9px 0;
+            }
+            .copy {
+                margin-top: 38px;
+                padding-top: 22px;
+                border-top: 1px solid var(--line);
+                display: flex;
+                justify-content: space-between;
+                gap: 20px;
+                color: #888;
+                font-size: 10px;
+            }
+            .wa {
+                position: fixed;
+                right: 22px;
+                bottom: 22px;
+                z-index: 60;
+                width: 58px;
+                height: 58px;
+                border-radius: 50%;
+                display: grid;
+                place-items: center;
+                background: var(--green);
+                color: #fff;
+                font-weight: 800;
+                box-shadow: 0 15px 38px rgba(37, 211, 102, 0.35);
+            }
+            .official {
+                margin-top: 34px;
+                padding: 22px 24px;
+                border: 1px solid rgba(255, 255, 255, 0.14);
+                border-radius: 16px;
+                background: #0b0b0b;
+                color: #c9c9c5;
+            }
+            .official strong {
+                display: block;
+                font-size: 10px;
+                letter-spacing: 0.14em;
+                color: #e8402f;
+                font-family: "Archivo", sans-serif;
+            }
+            .official-grid {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 8px 14px;
+                margin-top: 12px;
+                font-size: 11px;
+                color: #c9c9c5;
+            }
+            @media (max-width: 980px) {
+                .official-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+            }
+            .reveal {
+                opacity: 0;
+                transform: translateY(22px);
+                transition:
+                    opacity 0.6s ease,
+                    transform 0.6s ease;
+            }
+            .reveal.in {
+                opacity: 1;
+                transform: none;
+            }
+            @media (prefers-reduced-motion: reduce) {
+                .reveal {
+                    opacity: 1;
+                    transform: none;
+                    transition: none;
+                }
+            }
+            @media (max-width: 980px) {
+                .links {
+                    display: none;
+                }
+                .hero-grid {
+                    grid-template-columns: 1fr;
+                    gap: 40px;
+                }
+                .visual {
+                    min-height: 500px;
+                }
+                .product-grid,
+                .why-grid,
+                .steps {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .relife-panel {
+                    grid-template-columns: 1fr;
+                }
+                .footer-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+            }
+            @media (max-width: 680px) {
+                .shell {
+                    width: min(100% - 28px, 1200px);
+                }
+                .announcement .shell {
+                    justify-content: center;
+                    text-align: center;
+                }
+                .announcement span:last-child {
+                    display: none;
+                }
+                .logo img {
+                    width: 175px;
+                }
+                .actions .btn-ghost {
+                    display: none;
+                }
+                .hero-grid {
+                    padding: 54px 0;
+                }
+                h1 {
+                    font-size: 50px;
+                }
+                .hero-copy > p {
+                    font-size: 15px;
+                }
+                .hero-actions {
+                    display: grid;
+                }
+                .hero-proof {
+                    grid-template-columns: 1fr;
+                }
+                .visual {
+                    transform: scale(0.84);
+                    transform-origin: center top;
+                    min-height: 430px;
+                }
+                .stats-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                .stat:nth-child(2) {
+                    border-right: 0;
+                }
+                .stat:nth-child(-n + 2) {
+                    border-bottom: 1px solid var(--line);
+                }
+                section {
+                    padding: 72px 0;
+                }
+                .section-head {
+                    display: block;
+                }
+                .section-head p {
+                    margin-top: 16px;
+                }
+                .product-grid,
+                .why-grid,
+                .steps {
+                    grid-template-columns: 1fr;
+                }
+                .relife-panel {
+                    padding: 32px 22px;
+                }
+                .cta-box {
+                    grid-template-columns: 1fr;
+                    padding: 30px 22px;
+                }
+                .footer-grid {
+                    grid-template-columns: 1fr;
+                }
+                .copy {
+                    flex-direction: column;
+                }
+            }
+        </style>
     </head>
     <body>
-        <div class="topbar">
-            <div class="shell topbar__inner">
-                <span>Authentic devices. Transparent value.</span>
-                <span>2A Olaide Tomori Street, Ikeja</span>
+        <div class="announcement">
+            <div class="shell">
+                <span
+                    >Authentic devices. Smarter upgrades. Trusted support.</span
+                >
+                <span>2A Olaide Tomori Street, Ikeja, Computer Village</span>
             </div>
         </div>
 
-        <header class="shell nav">
-            <a class="nav__brand" href="/" aria-label="Jabulani Express">
-                <img src="/logo-horizontal.png" alt="Jabulani Express" />
-            </a>
-            <nav class="nav__links" aria-label="Sections">
-                <a href="#devices">Devices</a>
-                <a href="#relife">Trade-in</a>
-                <a href="#lines">Official lines</a>
-                <a href="#visit">Visit us</a>
-            </nav>
-            <a
-                class="btn btn--solid nav__cta"
-                href="https://wa.me/2347040119765?text=Hello%20Jabulani%20Express%2C%20I%27d%20like%20to%20ask%20about%20a%20device."
-                >Chat with sales</a
-            >
+        <nav class="nav">
+            <div class="shell nav-inner">
+                <a class="logo" href="/"
+                    ><img
+                        src="/logo-horizontal.png"
+                        alt="Jabulani Express logo"
+                /></a>
+                <div class="links">
+                    <a href="#shop">Shop</a>
+                    <a href="#relife">Swap / Trade-In</a>
+                    <a href="#why">Why Jabulani</a>
+                    <a href="#process">How It Works</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="actions">
+                    <a
+                        class="btn btn-ghost"
+                        href="https://wa.me/2348149166290"
+                        target="_blank"
+                        rel="noopener"
+                        >WhatsApp</a
+                    >
+                    <a
+                        class="btn btn-primary"
+                        href="https://tradein.jabulaniexpress.com"
+                        target="_blank"
+                        rel="noopener"
+                        >Check Trade-In Value</a
+                    >
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Jabulani Express</span>
+                    <h1>Premium technology. <span>Smarter value.</span></h1>
+                    <p>
+                        Shop authentic smartphones, laptops and accessories, or
+                        turn your current device into value through Jabulani
+                        Express ReLife.
+                    </p>
+                    <div class="hero-actions">
+                        <a
+                            class="btn btn-primary"
+                            href="https://wa.me/2348149166290"
+                            target="_blank"
+                            rel="noopener"
+                            >Shop Available Devices</a
+                        >
+                        <a
+                            class="btn btn-ghost"
+                            href="https://tradein.jabulaniexpress.com"
+                            target="_blank"
+                            rel="noopener"
+                            >Trade In Your Phone</a
+                        >
+                    </div>
+                    <div class="hero-proof">
+                        <div>
+                            <strong>Authentic Devices</strong
+                            ><span
+                                >Verified products from trusted supply
+                                channels.</span
+                            >
+                        </div>
+                        <div>
+                            <strong>Transparent Trade-In</strong
+                            ><span
+                                >Get a realistic estimate before visiting our
+                                store.</span
+                            >
+                        </div>
+                        <div>
+                            <strong>Real Support</strong
+                            ><span
+                                >Human assistance before and after your
+                                purchase.</span
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="visual" aria-hidden="true">
+                    <div class="orb"></div>
+                    <div class="phone">
+                        <div class="phone-screen">
+                            <span class="mini-brand">Jabulani · ReLife</span>
+                            <strong class="device-name"
+                                >iPhone 13 · 128GB</strong
+                            >
+                            <span class="device-sub"
+                                >Unlocked · iCloud signed out</span
+                            >
+                            <div class="conditions">
+                                <span class="active">Excellent</span
+                                ><span>Good</span><span>Rough</span>
+                            </div>
+                            <div class="fault">No faults reported</div>
+                            <div class="estimate">
+                                <small>Your estimate</small
+                                ><strong>₦245,000</strong
+                                ><span>Final value confirmed in store</span>
+                            </div>
+                            <div class="phone-cta">Lock my quote</div>
+                        </div>
+                    </div>
+                    <div class="badge">
+                        <small>RELIFE TRADE-IN</small
+                        ><strong>Your old phone still has value.</strong>
+                    </div>
+                </div>
+            </div>
         </header>
 
-        <main>
-            <section class="shell hero">
-                <h1 class="hero__title">
-                    <span class="hero__line">Authentic devices.</span>
-                    <span class="hero__line hero__line--red"
-                        >Transparent
-                        <span class="hero__bind">value.<svg
-                            class="hero__dots"
-                            viewBox="0 0 190 84"
-                            aria-hidden="true"
-                        >
-                            <circle cx="14" cy="16" r="13" />
-                            <circle cx="52" cy="14" r="11" />
-                            <circle cx="88" cy="13" r="9" />
-                            <circle cx="120" cy="12" r="7" />
-                            <circle cx="148" cy="11" r="5" />
-                            <circle cx="170" cy="10" r="3.5" />
-                            <circle cx="24" cy="50" r="10" />
-                            <circle cx="58" cy="46" r="8" />
-                            <circle cx="90" cy="43" r="6" />
-                            <circle cx="118" cy="41" r="4.5" />
-                            <circle cx="142" cy="39" r="3" />
-                            <circle cx="40" cy="76" r="7" />
-                            <circle cx="68" cy="72" r="5" />
-                            <circle cx="92" cy="69" r="3.5" />
-                            <circle cx="112" cy="67" r="2.5" />
-                        </svg></span
-                        ></span
-                    >
-                </h1>
-                <div class="hero__foot">
-                    <p class="hero__sub">
-                        New and clean UK-used iPhone, Samsung and Pixel — sold,
-                        swapped and IMEI-checked at our Computer Village store.
-                    </p>
-                    <div class="hero__cta">
-                        <a
-                            class="btn btn--solid"
-                            href="https://wa.me/2347040119765?text=Hello%20Jabulani%20Express%2C%20I%27d%20like%20to%20ask%20about%20a%20device."
-                            >Chat with sales on WhatsApp</a
-                        >
-                        <a class="btn btn--ghost" href="https://tradein.jabulaniexpress.com/"
-                            >Get a trade-in estimate</a
-                        >
-                    </div>
+        <div class="stats">
+            <div class="shell stats-grid">
+                <div class="stat">
+                    <strong>2018</strong><span>Serving customers since</span>
                 </div>
-            </section>
-
-            <section class="offers" id="devices">
-                <div class="shell offers__grid">
-                    <article class="offer">
-                        <h2>Buy a device</h2>
-                        <p>
-                            iPhone, Samsung and Pixel — new and clean UK-used
-                            units, inspected before they reach the shelf.
-                        </p>
-                    </article>
-                    <article class="offer">
-                        <h2>Trade in with ReLife</h2>
-                        <p>
-                            Price your current phone online in under a minute,
-                            then take it as cash or credit toward any device in
-                            store.
-                        </p>
-                        <a class="offer__link" href="https://tradein.jabulaniexpress.com/"
-                            >Start an estimate</a
-                        >
-                    </article>
-                    <article class="offer">
-                        <h2>Retail &amp; bulk</h2>
-                        <p>
-                            One phone or many — we handle single purchases and
-                            bulk trade-ins for teams and resellers.
-                        </p>
-                    </article>
+                <div class="stat">
+                    <strong>70+</strong><span>Models on ReLife</span>
                 </div>
-            </section>
-
-            <section class="relife" id="relife">
-                <div class="shell relife__inner">
-                    <div class="relife__copy">
-                        <div class="eyebrow eyebrow--ondark">
-                            <em>ReLife</em> — trade-in &amp; upgrade
-                        </div>
-                        <h2>Your old phone can pay for your next one.</h2>
-                        <p>
-                            Answer six questions about your device and get a
-                            realistic naira estimate — then finish with a
-                            physical inspection at the store.
-                        </p>
-                        <a class="btn btn--red" href="https://tradein.jabulaniexpress.com/"
-                            >Price my phone</a
-                        >
-                    </div>
-                    <img
-                        class="relife__truck"
-                        src="/logo-truck.png"
-                        alt=""
-                        aria-hidden="true"
-                    />
+                <div class="stat">
+                    <strong>Cash</strong><span>Or upgrade credit</span>
                 </div>
-            </section>
-
-            <section class="shell lines" id="lines">
-                <div class="lines__head">
-                    <div class="eyebrow">Official Jabulani lines</div>
-                    <h2>These are our only numbers.</h2>
-                    <p class="lines__warn">
-                        Anything different is not us. If someone contacts you
-                        from another number using our name, do not pay them.
-                    </p>
+                <div class="stat">
+                    <strong>Ikeja</strong><span>Physical showroom</span>
                 </div>
-                <ul class="lines__board">
-                    <li class="lines__row">
-                        <span class="lines__num">0704 011 9765</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2347040119765">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0814 916 6290</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2348149166290">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6792</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2349169986792">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6797</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2349169986797">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6803</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2349169986803">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0903 889 5069</span>
-                        <span class="lines__role">Sales</span>
-                        <a class="lines__wa" href="https://wa.me/2349038895069">WhatsApp</a>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6793</span>
-                        <span class="lines__role">Inventory</span>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6798</span>
-                        <span class="lines__role">Inventory</span>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0916 998 6804</span>
-                        <span class="lines__role">Finance / Accounts</span>
-                    </li>
-                    <li class="lines__row">
-                        <span class="lines__num">0913 400 0803</span>
-                        <span class="lines__role">Logistics</span>
-                    </li>
-                </ul>
-            </section>
+            </div>
+        </div>
 
-            <section class="visit" id="visit">
-                <div class="shell visit__inner">
+        <section class="products" id="shop">
+            <div class="shell">
+                <div class="section-head">
                     <div>
-                        <div class="eyebrow">Visit the store</div>
+                        <span class="eyebrow">What We Sell</span>
                         <h2>
-                            2A Olaide Tomori Street,<br />Computer Village,
-                            Ikeja, Lagos.
+                            Everything you need to stay connected and
+                            productive.
+                        </h2>
+                    </div>
+                    <p>
+                        From flagship smartphones to dependable laptops and
+                        accessories, we make quality technology easier to buy.
+                    </p>
+                </div>
+                <div class="product-grid">
+                    <article class="card">
+                        <div class="icon">P</div>
+                        <div>
+                            <h3>Smartphones</h3>
+                            <p>
+                                New and premium pre-owned iPhone, Samsung and
+                                Google Pixel devices.
+                            </p>
+                            <a href="https://wa.me/2348149166290"
+                                >Shop phones →</a
+                            >
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="icon">L</div>
+                        <div>
+                            <h3>Laptops</h3>
+                            <p>
+                                Reliable HP, Dell, Lenovo and Apple laptops for
+                                work, school and business.
+                            </p>
+                            <a href="https://wa.me/2348149166290"
+                                >Shop laptops →</a
+                            >
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="icon">A</div>
+                        <div>
+                            <h3>Accessories</h3>
+                            <p>
+                                Chargers, earbuds, cases, power solutions and
+                                everyday tech essentials.
+                            </p>
+                            <a href="https://wa.me/2348149166290"
+                                >Shop accessories →</a
+                            >
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="icon">R</div>
+                        <div>
+                            <h3>ReLife Phone Swap</h3>
+                            <p>
+                                Swap your old phone &mdash; get an instant
+                                online estimate and use its value toward your
+                                next upgrade.
+                            </p>
+                            <a href="https://tradein.jabulaniexpress.com"
+                                >Get estimate →</a
+                            >
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="relife">
+            <div class="shell">
+                <div class="relife-panel">
+                    <div>
+                        <span class="eyebrow" style="color: #fff"
+                            >Jabulani Express ReLife</span
+                        >
+                        <h2>
+                            Swap smarter. Your old phone can pay for your next
+                            one.
                         </h2>
                         <p>
-                            Trade-ins, inspections and settlement all happen in
-                            store — we don't complete swaps by courier or at
-                            your home.
+                            Use our live swap calculator to get a realistic
+                            estimate in under a minute. Then visit our Ikeja
+                            showroom for inspection, final confirmation and
+                            settlement &mdash; swap to cash or swap and top up
+                            to a better phone.
                         </p>
                         <a
-                            class="btn btn--ghost"
-                            href="https://www.google.com/maps/search/?api=1&query=2A+Olaide+Tomori+Street+Ikeja+Lagos"
-                            >Open in Google Maps</a
+                            class="btn"
+                            href="https://tradein.jabulaniexpress.com"
+                            target="_blank"
+                            rel="noopener"
+                            >Use ReLife Calculator</a
+                        >
+                    </div>
+                    <div class="calc-card">
+                        <div class="calc-head">
+                            <strong>ReLife Estimate</strong
+                            ><span>4/7 completed</span>
+                        </div>
+                        <div class="calc-row">
+                            <span>Brand</span><strong>iPhone</strong>
+                        </div>
+                        <div class="calc-row">
+                            <span>Model</span
+                            ><strong>iPhone 15 Pro Max · 256GB</strong>
+                        </div>
+                        <div class="calc-row">
+                            <span>Condition</span
+                            ><strong>Excellent · Factory Unlocked</strong>
+                        </div>
+                        <div class="calc-result">
+                            <small>Estimated trade-in value</small
+                            ><strong>₦630,000</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why">
+            <div class="shell">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">Why Jabulani</span>
+                        <h2>More than a store. Your technology partner.</h2>
+                    </div>
+                    <p>
+                        We combine product quality, transparent value and
+                        dependable support in one premium customer experience.
+                    </p>
+                </div>
+                <div class="why-grid">
+                    <article class="why">
+                        <span>01</span>
+                        <h3>Verified Products</h3>
+                        <p>
+                            Every device is carefully checked before it reaches
+                            the customer.
+                        </p>
+                    </article>
+                    <article class="why">
+                        <span>02</span>
+                        <h3>Transparent Pricing</h3>
+                        <p>
+                            Clear information, realistic trade-in estimates and
+                            no hidden process.
+                        </p>
+                    </article>
+                    <article class="why">
+                        <span>03</span>
+                        <h3>Physical Showroom</h3>
+                        <p>
+                            Visit our Computer Village location for purchases,
+                            inspections and support.
+                        </p>
+                    </article>
+                    <article class="why">
+                        <span>04</span>
+                        <h3>After-Sales Support</h3>
+                        <p>
+                            Real assistance from product selection through setup
+                            and after-sales needs.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="dark" id="process">
+            <div class="shell">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">Simple Process</span>
+                        <h2>From enquiry to your next device.</h2>
+                    </div>
+                    <p>
+                        Whether buying outright or trading in, your journey is
+                        designed to be clear and convenient.
+                    </p>
+                </div>
+                <div class="steps">
+                    <article class="step">
+                        <span class="n">STEP 01</span>
+                        <h3>Choose Your Device</h3>
+                        <p>
+                            Browse available products or tell our team exactly
+                            what you need.
+                        </p>
+                    </article>
+                    <article class="step">
+                        <span class="n">STEP 02</span>
+                        <h3>Get Guidance</h3>
+                        <p>
+                            Compare specifications, pricing, condition and
+                            upgrade options.
+                        </p>
+                    </article>
+                    <article class="step">
+                        <span class="n">STEP 03</span>
+                        <h3>Pay or Trade In</h3>
+                        <p>
+                            Buy outright or apply your inspected device value
+                            toward an upgrade.
+                        </p>
+                    </article>
+                    <article class="step">
+                        <span class="n">STEP 04</span>
+                        <h3>Enjoy Your Upgrade</h3>
+                        <p>
+                            Receive your device with the support needed to start
+                            confidently.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="contact">
+            <div class="shell">
+                <div class="cta-box">
+                    <div>
+                        <h2>Ready to buy or upgrade?</h2>
+                        <p>
+                            Speak with a Jabulani Express advisor or visit our
+                            Ikeja showroom.
+                        </p>
+                    </div>
+                    <div class="actions">
+                        <a
+                            class="btn btn-primary"
+                            href="https://wa.me/2348149166290"
+                            >Chat on WhatsApp</a
+                        ><a class="btn btn-ghost" href="tel:+2348149166290"
+                            >Call 0814 916 6290</a
                         >
                     </div>
                 </div>
-            </section>
-        </main>
+            </div>
+        </section>
 
-        <footer class="footer">
-            <div class="shell footer__inner">
-                <img
-                    class="footer__logo"
-                    src="/logo-horizontal-dark.png"
-                    alt="Jabulani Express"
-                />
-                <p>
-                    Authentic devices. Transparent value. —
-                    <a href="https://tradein.jabulaniexpress.com/">ReLife trade-in</a>
-                </p>
-                <small>© <span id="year"></span> Jabulani Express Limited.</small>
+        <footer>
+            <div class="shell">
+                <div class="footer-grid">
+                    <div class="footer-logo">
+                        <img
+                            src="/logo-horizontal.png"
+                            alt="Jabulani Express logo"
+                        />
+                        <p>
+                            Authentic smartphones, laptops, accessories and
+                            transparent trade-in solutions for customers who
+                            want better technology and better value.
+                        </p>
+                    </div>
+                    <div class="fcol">
+                        <strong>Explore</strong><a href="#shop">Shop</a
+                        ><a href="#relife">Trade In</a
+                        ><a href="#why">Why Jabulani</a
+                        ><a href="#process">How It Works</a>
+                    </div>
+                    <div class="fcol">
+                        <strong>Contact</strong
+                        ><a href="https://wa.me/2348149166290">0814 916 6290</a
+                        ><a href="https://instagram.com/jabulani_express"
+                            >Instagram · @jabulani_express</a
+                        ><a href="https://x.com/shop_jabulaniE"
+                            >X · @shop_jabulaniE</a
+                        ><a href="https://tiktok.com/@jabulaniexpress"
+                            >TikTok · @jabulaniexpress</a
+                        ><span>Computer Village, Ikeja</span>
+                    </div>
+                    <div class="fcol">
+                        <strong>Store Address</strong
+                        ><span>2A Olaide Tomori Street</span
+                        ><span>Ikeja, Computer Village</span
+                        ><span>Lagos, Nigeria</span>
+                    </div>
+                </div>
+                <div class="official">
+                    <strong
+                        >OFFICIAL JABULANI LINES — ANYTHING DIFFERENT IS NOT
+                        US</strong
+                    >
+                    <div class="official-grid">
+                        <span>0704 011 9765 · Sales</span
+                        ><span>0814 916 6290 · Sales</span>
+                        <span>0916 998 6792 · Sales</span
+                        ><span>0916 998 6797 · Sales</span>
+                        <span>0916 998 6803 · Sales</span
+                        ><span>0903 889 5069 · Sales</span>
+                        <span>0916 998 6793 · Inventory</span
+                        ><span>0916 998 6798 · Inventory</span>
+                        <span>0916 998 6804 · Finance</span
+                        ><span>0913 400 0803 · Logistics</span>
+                    </div>
+                </div>
+                <div class="copy">
+                    <span
+                        >© <span id="year"></span> Jabulani Express Limited. All
+                        rights reserved.</span
+                    ><span>Powered by innovation. Driven by values.</span>
+                </div>
             </div>
         </footer>
 
-        <script type="module" src="/src/main.js"></script>
+        <a
+            class="wa"
+            href="https://wa.me/2348149166290"
+            target="_blank"
+            rel="noopener"
+            aria-label="Chat on WhatsApp"
+            >WA</a
+        >
+        <script>
+            document.getElementById("year").textContent =
+                new Date().getFullYear();
+        </script>
+        <script>
+            // Rotate WhatsApp CTAs across all official sales lines
+            (function () {
+                var LINES = [
+                    "2347040119765",
+                    "2348149166290",
+                    "2349169986803",
+                    "2349038895069",
+                    "2349169986792",
+                    "2349169986797",
+                ];
+                var pick = LINES[Math.floor(Math.random() * LINES.length)];
+                document
+                    .querySelectorAll('a[href^="https://wa.me/"]')
+                    .forEach(function (a) {
+                        a.href = a.href.replace(/wa\.me\/\d+/, "wa.me/" + pick);
+                    });
+            })();
+            // Gentle scroll-reveal on sections
+            (function () {
+                var els = document.querySelectorAll(
+                    "section, .stats, .cta-box",
+                );
+                els.forEach(function (el) {
+                    el.classList.add("reveal");
+                });
+                if (!("IntersectionObserver" in window)) {
+                    els.forEach(function (el) {
+                        el.classList.add("in");
+                    });
+                    return;
+                }
+                var io = new IntersectionObserver(
+                    function (entries) {
+                        entries.forEach(function (e) {
+                            if (e.isIntersecting) {
+                                e.target.classList.add("in");
+                                io.unobserve(e.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.12 },
+                );
+                els.forEach(function (el) {
+                    io.observe(el);
+                });
+            })();
+        </script>
     </body>
 </html>
