@@ -118,6 +118,8 @@
                 border-bottom: 1px solid rgba(0, 0, 0, 0.06);
             }
             .nav-inner {
+                width: calc(100% - 48px);
+                max-width: none;
                 min-height: 82px;
                 display: flex;
                 align-items: center;
@@ -131,20 +133,25 @@
             }
             .links {
                 display: flex;
-                gap: 28px;
+                gap: 22px;
                 align-items: center;
                 font-size: 13px;
                 font-weight: 600;
+            }
+            .links a {
+                white-space: nowrap;
             }
             .links a:hover {
                 color: var(--red);
             }
             .actions {
                 display: flex;
+                flex-wrap: wrap;
                 gap: 10px;
                 align-items: center;
             }
             .btn {
+                white-space: nowrap;
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
@@ -815,10 +822,12 @@
                     transition: none;
                 }
             }
-            @media (max-width: 980px) {
+            @media (max-width: 1150px) {
                 .links {
                     display: none;
                 }
+            }
+            @media (max-width: 980px) {
                 .hero-grid {
                     grid-template-columns: 1fr;
                     gap: 40px;
@@ -850,10 +859,15 @@
                     display: none;
                 }
                 .logo img {
-                    width: 175px;
+                    width: 150px;
                 }
                 .actions .btn-ghost {
                     display: none;
+                }
+                .nav .actions .btn {
+                    min-height: 42px;
+                    padding: 0 14px;
+                    font-size: 12px;
                 }
                 .hero-grid {
                     padding: 54px 0;
@@ -937,6 +951,7 @@
                     <a href="/lla-physical-sim-guide/">SIM Guide</a>
                     <a href="#why">Why Jabulani</a>
                     <a href="#process">How It Works</a>
+                    <a href="/partners/">Partners</a>
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="actions">
@@ -1118,9 +1133,9 @@
                         <div>
                             <h3>ReLife Phone Swap</h3>
                             <p>
-                                Swap your old phone - get an instant
-                                online estimate and use its value toward your
-                                next upgrade.
+                                Swap your old phone - get an instant online
+                                estimate and use its value toward your next
+                                upgrade.
                             </p>
                             <a href="https://tradein.jabulaniexpress.com"
                                 >Get estimate →</a
@@ -1146,8 +1161,8 @@
                             Use our live swap calculator to get a realistic
                             estimate in under a minute. Then visit our Ikeja
                             showroom for inspection, final confirmation and
-                            settlement - swap to cash or swap and top up
-                            to a better phone.
+                            settlement - swap to cash or swap and top up to a
+                            better phone.
                         </p>
                         <a
                             class="btn"
@@ -1322,7 +1337,8 @@
                         ><a href="#relife">Trade In</a
                         ><a href="/lla-physical-sim-guide/">LLA SIM Guide</a
                         ><a href="#why">Why Jabulani</a
-                        ><a href="#process">How It Works</a>
+                        ><a href="#process">How It Works</a
+                        ><a href="/partners/">Partners</a>
                     </div>
                     <div class="fcol">
                         <strong>Contact</strong

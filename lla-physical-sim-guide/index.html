@@ -678,6 +678,8 @@
                 border-bottom: 1px solid rgba(0, 0, 0, 0.06);
             }
             .site-nav .nav-inner {
+                width: calc(100% - 48px);
+                max-width: none;
                 min-height: 82px;
                 display: flex;
                 align-items: center;
@@ -691,7 +693,7 @@
             }
             .site-nav .links {
                 display: flex;
-                gap: 28px;
+                gap: 22px;
                 align-items: center;
                 font-size: 13px;
                 font-weight: 600;
@@ -700,6 +702,8 @@
             .site-nav .links a {
                 text-decoration: none;
                 text-transform: none;
+                color: #1b1815;
+                white-space: nowrap;
             }
             .site-nav .links a:hover {
                 color: #ca2a1e;
@@ -713,6 +717,7 @@
                 align-items: center;
             }
             .jx-btn {
+                white-space: nowrap;
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
@@ -836,10 +841,12 @@
             .jx-footer p {
                 max-width: none;
             }
-            @media (max-width: 980px) {
+            @media (max-width: 1150px) {
                 .site-nav .links {
                     display: none;
                 }
+            }
+            @media (max-width: 980px) {
                 .jx-footer .footer-grid {
                     grid-template-columns: repeat(2, 1fr);
                 }
@@ -859,10 +866,15 @@
                     display: none;
                 }
                 .site-nav .logo img {
-                    width: 175px;
+                    width: 150px;
                 }
                 .site-nav .actions .jx-btn-ghost {
                     display: none;
+                }
+                .site-nav .actions .jx-btn {
+                    min-height: 42px;
+                    padding: 0 14px;
+                    font-size: 12px;
                 }
                 .jx-footer .footer-grid {
                     grid-template-columns: 1fr;
@@ -898,6 +910,7 @@
                     >
                     <a href="/#why">Why Jabulani</a>
                     <a href="/#process">How It Works</a>
+                    <a href="/partners/">Partners</a>
                     <a href="/#contact">Contact</a>
                 </div>
                 <div class="actions">
@@ -958,16 +971,15 @@
                 <div class="short">
                     <p>
                         An LLA Physical SIM unit is a brand-new-grade US iPhone
-                        with a precision-engineered SIM slot added - 
-                        original screen, original camera, original casing, 0
-                        cycle count on 17 Pro &amp; Pro Max - at a
-                        fraction of the non-active price. We back every one with
-                        a
+                        with a precision-engineered SIM slot added - original
+                        screen, original camera, original casing, 0 cycle count
+                        on 17 Pro &amp; Pro Max - at a fraction of the
+                        non-active price. We back every one with a
                         <strong
                             >1-year warranty that covers the engineered slot
                             itself</strong
                         >
- - and a true 30-day money-back guarantee.
+                        - and a true 30-day money-back guarantee.
                     </p>
                 </div>
             </div>
@@ -979,9 +991,9 @@
                 <h2>What is an LLA Physical SIM unit?</h2>
                 <p>
                     US-market iPhones (model code LL/A) ship without a SIM tray
- - Apple made them eSIM-only from the 14 series onward.
-                    In Nigeria, that single limitation makes them trade far
-                    below international versions of the exact same hardware.
+                    - Apple made them eSIM-only from the 14 series onward. In
+                    Nigeria, that single limitation makes them trade far below
+                    international versions of the exact same hardware.
                 </p>
                 <p>
                     Our 16 &amp; 17 series units close that gap: a physical SIM
@@ -1115,10 +1127,7 @@
                         </div>
                         <div class="cell lla">
                             <span class="tag">LLA</span
-                            ><span
-                                >1 year - backed by us. Slot
-                                included.</span
-                            >
+                            ><span>1 year - backed by us. Slot included.</span>
                         </div>
                     </div>
 
@@ -1157,12 +1166,12 @@
                 </p>
                 <p>
                     These are US-market units that originally shipped locked to
-                    American carriers - AT&amp;T, T-Mobile, Verizon. That
-                    is the lock you're seeing in Settings: it stayed behind with
-                    the software. The engineered slot doesn't answer to it.
-                    Insert MTN, it connects. Insert Glo beside it, it connects
-                    too - which is what 2,000+ units in customers' hands
-                    are doing right now.
+                    American carriers - AT&amp;T, T-Mobile, Verizon. That is the
+                    lock you're seeing in Settings: it stayed behind with the
+                    software. The engineered slot doesn't answer to it. Insert
+                    MTN, it connects. Insert Glo beside it, it connects too -
+                    which is what 2,000+ units in customers' hands are doing
+                    right now.
                 </p>
                 <div class="mock">
                     <div class="mrow">
@@ -1207,8 +1216,7 @@
                     <strong>original casing</strong>. The original screen stays.
                     The original camera stays. Nothing aftermarket goes in. That
                     is why we can put a full year of warranty behind these units
- - and why we couldn't say the same for the old
-                    generation.
+                    - and why we couldn't say the same for the old generation.
                 </p>
                 <div class="cards">
                     <div class="qcard">
@@ -1232,17 +1240,15 @@
         <section id="models">
             <div class="wrap">
                 <div class="eyebrow">Decode the market</div>
-                <h2>
-                    LLA vs ZP/A vs ZA/A - what iPhone model codes mean
-                </h2>
+                <h2>LLA vs ZP/A vs ZA/A - what iPhone model codes mean</h2>
                 <p>
                     Every iPhone carries a region code:
                     <strong
                         >Settings &rarr; General &rarr; About &rarr; Model
                         Number</strong
                     >
- - the letters before the slash. Computer Village
-                    trades on these codes, so learn the four that matter:
+                    - the letters before the slash. Computer Village trades on
+                    these codes, so learn the four that matter:
                 </p>
                 <div class="cards">
                     <div class="qcard">
@@ -1250,15 +1256,15 @@
                         <p>
                             eSIM-only since the 14 series, usually
                             carrier-locked. The cheapest iPhones in the world
-                            market - and the raw material for our
-                            engineered units.
+                            market - and the raw material for our engineered
+                            units.
                         </p>
                     </div>
                     <div class="qcard">
                         <h3>ZP/A - Hong Kong</h3>
                         <p>
-                            Prized in this market for dual physical SIM - 
-                            and priced for it.
+                            Prized in this market for dual physical SIM - and
+                            priced for it.
                         </p>
                     </div>
                     <div class="qcard">
@@ -1271,18 +1277,18 @@
                     <div class="qcard">
                         <h3>B/A - United Kingdom</h3>
                         <p>
-                            The source of &ldquo;UK used&rdquo; stock - 
-                            new ones trade high, used ones carry the risks in
-                            the table above.
+                            The source of &ldquo;UK used&rdquo; stock - new ones
+                            trade high, used ones carry the risks in the table
+                            above.
                         </p>
                     </div>
                 </div>
                 <p style="margin-top: 1rem">
                     Here is the whole business in one sentence:
                     <strong
-                        >our engineered LL/A build delivers dual physical SIM
- - the feature this market pays ZP/A premiums for
- - at LL/A money.</strong
+                        >our engineered LL/A build delivers dual physical SIM -
+                        the feature this market pays ZP/A premiums for - at LL/A
+                        money.</strong
                     >
                 </p>
             </div>
@@ -1312,17 +1318,17 @@
                         <div class="t">LLA Physical SIM</div>
                         <div class="big">1 Full Year</div>
                         <p>
-                            Backed by Jabulani Express. Claimed in Ikeja - 
-                            not at a service centre abroad.
+                            Backed by Jabulani Express. Claimed in Ikeja - not
+                            at a service centre abroad.
                         </p>
                     </div>
                 </div>
                 <div class="slotline">
                     <p>
-                        And yes - the 1-year warranty covers the
-                        engineered SIM slot itself. If the slot ever develops a
-                        fault, bring the phone in. We fix it or we replace it.
-                        That is how sure we are of this build.
+                        And yes - the 1-year warranty covers the engineered SIM
+                        slot itself. If the slot ever develops a fault, bring
+                        the phone in. We fix it or we replace it. That is how
+                        sure we are of this build.
                     </p>
                 </div>
                 <div class="inkline">
@@ -1390,20 +1396,19 @@ END TODO -->
             <div class="wrap">
                 <div class="eyebrow">Verify everything</div>
                 <h2>
-                    Buy the phone you can verify - not the story you are
-                    told.
+                    Buy the phone you can verify - not the story you are told.
                 </h2>
                 <p>
                     That rule applies to us too. Here is what a properly
-                    engineered unit should do - and how to prove it on the
-                    exact phone in your hand before any money moves.
+                    engineered unit should do - and how to prove it on the exact
+                    phone in your hand before any money moves.
                 </p>
                 <div class="exp">
                     <div class="erow">
                         <h4>Nigerian networks</h4>
                         <p>
                             <strong>Expected:</strong> MTN, Airtel, Glo, 9mobile
- - single or dual.
+                            - single or dual.
                         </p>
                         <p>
                             <strong>Verify:</strong> insert your own SIM;
@@ -1428,8 +1433,8 @@ END TODO -->
                         </p>
                         <p>
                             <strong>Verify:</strong> Activation Lock removed,
-                            previous Apple ID signed out - sign in with
-                            yours only after purchase.
+                            previous Apple ID signed out - sign in with yours
+                            only after purchase.
                         </p>
                     </div>
                     <div class="erow">
@@ -1457,16 +1462,16 @@ END TODO -->
                             Pro Max; near-new elsewhere.
                         </p>
                         <p>
-                            <strong>Verify:</strong> the battery screen itself
- - never a verbal claim, ours included.
+                            <strong>Verify:</strong> the battery screen itself -
+                            never a verbal claim, ours included.
                         </p>
                     </div>
                 </div>
                 <h2 style="margin-top: 2.2rem">The 12 checks before you pay</h2>
                 <p>
-                    This checklist matters more than any sales pitch - 
-                    including ours. A seller comfortable with all twelve is
-                    telling you something. So is a seller who isn't.
+                    This checklist matters more than any sales pitch - including
+                    ours. A seller comfortable with all twelve is telling you
+                    something. So is a seller who isn't.
                 </p>
                 <ol class="checklist">
                     <li>
@@ -1475,8 +1480,8 @@ END TODO -->
                         receipt.
                     </li>
                     <li>
-                        <strong>Insert your own SIM</strong> - the network
-                        you actually use - and watch it register.
+                        <strong>Insert your own SIM</strong> - the network you
+                        actually use - and watch it register.
                     </li>
                     <li>
                         <strong>Place a real call.</strong> Earpiece,
@@ -1533,10 +1538,10 @@ END TODO -->
                     </summary>
                     <p>
                         Our units have updated through every iOS release since
-                        we started selling them without losing network - 
-                        across 2,000+ phones in customers' hands. Update
-                        normally. And if anything ever changes on your unit,
-                        that is exactly what the 1-year warranty exists for.
+                        we started selling them without losing network - across
+                        2,000+ phones in customers' hands. Update normally. And
+                        if anything ever changes on your unit, that is exactly
+                        what the 1-year warranty exists for.
                     </p>
                 </details>
 
@@ -1544,8 +1549,8 @@ END TODO -->
                     <summary>Can I run two Nigerian networks at once?</summary>
                     <p>
                         Yes. The engineered slot takes single or dual physical
-                        SIM - MTN + Airtel, Glo + 9mobile, any combination
-                        you like.
+                        SIM - MTN + Airtel, Glo + 9mobile, any combination you
+                        like.
                     </p>
                 </details>
 
@@ -1554,11 +1559,11 @@ END TODO -->
                         Does the conversion void Apple's warranty?
                     </summary>
                     <p>
-                        Yes - and we won't pretend otherwise. Apple's
-                        warranty doesn't cover a unit once the slot has been
-                        engineered in. That is exactly why we replace it with
-                        our own 1-year warranty, claimable at our shop in
-                        Computer Village, covering the slot itself.
+                        Yes - and we won't pretend otherwise. Apple's warranty
+                        doesn't cover a unit once the slot has been engineered
+                        in. That is exactly why we replace it with our own
+                        1-year warranty, claimable at our shop in Computer
+                        Village, covering the slot itself.
                     </p>
                 </details>
 
@@ -1567,9 +1572,9 @@ END TODO -->
                     <p>
                         Treat it as reduced. Engineering the slot means the unit
                         has been opened, so we don't promise Apple's factory
-                        water seal. Rain-splash is one thing - don't swim
-                        with it. We'd rather tell you this now than argue about
-                        it later.
+                        water seal. Rain-splash is one thing - don't swim with
+                        it. We'd rather tell you this now than argue about it
+                        later.
                     </p>
                 </details>
 
@@ -1593,8 +1598,7 @@ END TODO -->
                     <p>
                         17 Pro &amp; Pro Max units show a 0 cycle count. Other
                         models are near-new. Either way, we show you the battery
-                        screen before you pay - you never take our word
-                        for it.
+                        screen before you pay - you never take our word for it.
                     </p>
                 </details>
 
@@ -1627,15 +1631,15 @@ END TODO -->
                         No, and we won't blur that line. A factory-unlocked unit
                         reads clean in Settings. Ours are US carrier-locked
                         units whose engineered slot runs Nigerian networks
-                        regardless of the readout - and the 1-year
-                        warranty stands behind exactly that.
+                        regardless of the readout - and the 1-year warranty
+                        stands behind exactly that.
                     </p>
                 </details>
 
                 <details>
                     <summary>
-                        LLA physical SIM or a ZP/A Hong Kong unit - which
-                        should I buy?
+                        LLA physical SIM or a ZP/A Hong Kong unit - which should
+                        I buy?
                     </summary>
                     <p>
                         ZP/A trades at full international money, largely for its
@@ -1654,32 +1658,31 @@ END TODO -->
                     <p>
                         Across the 16 and 17 series, including 17 Pro and Pro
                         Max. Stock moves daily and naira prices move with it, so
-                        we keep prices off this page deliberately - 
-                        message us on WhatsApp for today's list.
+                        we keep prices off this page deliberately - message us
+                        on WhatsApp for today's list.
                     </p>
                 </details>
 
                 <details>
                     <summary>
-                        What should I check before paying - from us or
-                        anyone?
+                        What should I check before paying - from us or anyone?
                     </summary>
                     <p>
-                        Twelve - the full checklist is just above on this
-                        page. The five-second version: cycle count, panel,
-                        cameras, your own SIM connecting live, and a written
-                        warranty naming the slot. Any seller who resists that
-                        list is telling you something.
+                        Twelve - the full checklist is just above on this page.
+                        The five-second version: cycle count, panel, cameras,
+                        your own SIM connecting live, and a written warranty
+                        naming the slot. Any seller who resists that list is
+                        telling you something.
                     </p>
                 </details>
 
                 <details>
                     <summary>Is an LLA iPhone original?</summary>
                     <p>
-                        Yes - a genuine Apple iPhone built for the US
-                        market. LL/A is Apple's own region code, not a clone
-                        marker. What we add is the engineered slot; what we
-                        never touch is the screen, the cameras, or the board.
+                        Yes - a genuine Apple iPhone built for the US market.
+                        LL/A is Apple's own region code, not a clone marker.
+                        What we add is the engineered slot; what we never touch
+                        is the screen, the cameras, or the board.
                     </p>
                 </details>
 
@@ -1689,8 +1692,8 @@ END TODO -->
                     </summary>
                     <p>
                         Face ID, WhatsApp and your banking apps work as on any
-                        iPhone - set up Face ID yourself at purchase and
-                        see. Apple Pay depends on your bank's card support in
+                        iPhone - set up Face ID yourself at purchase and see.
+                        Apple Pay depends on your bank's card support in
                         Nigeria, not on this unit.
                     </p>
                 </details>
@@ -1701,41 +1704,40 @@ END TODO -->
                     </summary>
                     <p>
                         The engineered slot takes one or two physical SIMs.
-                        Whether eSIM remains active alongside can vary by unit
- - ask us to demonstrate it on the exact phone
-                        before you pay. Never buy on assumption; buy on
-                        demonstration.
+                        Whether eSIM remains active alongside can vary by unit -
+                        ask us to demonstrate it on the exact phone before you
+                        pay. Never buy on assumption; buy on demonstration.
                     </p>
                 </details>
 
                 <details>
                     <summary>Can I reset or restore the phone?</summary>
                     <p>
-                        Yes - treat it like any iPhone. If you want
-                        certainty, do your first full reset before leaving the
-                        shop and watch it come back clean with the network
-                        running. And the 1-year warranty and 30-day guarantee
-                        stand behind it either way.
+                        Yes - treat it like any iPhone. If you want certainty,
+                        do your first full reset before leaving the shop and
+                        watch it come back clean with the network running. And
+                        the 1-year warranty and 30-day guarantee stand behind it
+                        either way.
                     </p>
                 </details>
 
                 <details>
                     <summary>Can I resell it or trade it in later?</summary>
                     <p>
-                        It resells as what it is - an engineered physical
-                        SIM unit, into the same demand this page describes. Ask
-                        on WhatsApp about trade-in options when the time comes.
+                        It resells as what it is - an engineered physical SIM
+                        unit, into the same demand this page describes. Ask on
+                        WhatsApp about trade-in options when the time comes.
                     </p>
                 </details>
 
                 <details>
                     <summary>Do you deliver outside Lagos?</summary>
                     <p>
-                        Yes - delivery can be arranged nationwide on
-                        WhatsApp. Every promise on this page travels with the
-                        phone, including the 30-day money-back guarantee.
-                        Walk-in verification in Ikeja stays the gold standard if
-                        you can make it.
+                        Yes - delivery can be arranged nationwide on WhatsApp.
+                        Every promise on this page travels with the phone,
+                        including the 30-day money-back guarantee. Walk-in
+                        verification in Ikeja stays the gold standard if you can
+                        make it.
                     </p>
                 </details>
 
@@ -1757,11 +1759,11 @@ END TODO -->
                         What exactly does the 1-year warranty cover?
                     </summary>
                     <p>
-                        Hardware faults in normal use - including the
-                        engineered slot itself. It doesn't cover liquid damage,
-                        drops, unauthorised opening or third-party repairs, or
-                        software tampering. The full written terms come with
-                        your receipt.
+                        Hardware faults in normal use - including the engineered
+                        slot itself. It doesn't cover liquid damage, drops,
+                        unauthorised opening or third-party repairs, or software
+                        tampering. The full written terms come with your
+                        receipt.
                     </p>
                 </details>
             </div>
@@ -1772,9 +1774,9 @@ END TODO -->
                 <div class="eyebrow">Where this comes from</div>
                 <h2>Sources and editorial basis</h2>
                 <p>
-                    This guide combines Jabulani Express's own retail record
- - 2,000+ engineered units sold and supported - 
-                    with Apple's public documentation on SIM formats:
+                    This guide combines Jabulani Express's own retail record -
+                    2,000+ engineered units sold and supported - with Apple's
+                    public documentation on SIM formats:
                 </p>
                 <p>
                     <a
@@ -1806,9 +1808,9 @@ END TODO -->
                 <div class="eyebrow">Come and see it</div>
                 <h2>Verify it in person</h2>
                 <p>
-                    <strong>Jabulani Express</strong> - 3rd Floor,
-                    Taiyelolu Towers, Olaide Tomori Street, Computer Village,
-                    Ikeja, Lagos.
+                    <strong>Jabulani Express</strong> - 3rd Floor, Taiyelolu
+                    Towers, Olaide Tomori Street, Computer Village, Ikeja,
+                    Lagos.
                 </p>
                 <p>
                     WhatsApp:
@@ -1862,7 +1864,8 @@ END TODO -->
                         ><a href="/#relife">Trade In</a
                         ><a href="/lla-physical-sim-guide/">LLA SIM Guide</a
                         ><a href="/#why">Why Jabulani</a
-                        ><a href="/#process">How It Works</a>
+                        ><a href="/#process">How It Works</a
+                        ><a href="/partners/">Partners</a>
                     </div>
                     <div class="fcol">
                         <strong>Contact</strong
@@ -1891,8 +1894,8 @@ END TODO -->
                 </div>
                 <div class="official">
                     <strong
-                        >OFFICIAL JABULANI LINES - ANYTHING DIFFERENT IS
-                        NOT US</strong
+                        >OFFICIAL JABULANI LINES - ANYTHING DIFFERENT IS NOT
+                        US</strong
                     >
                     <div class="official-grid">
                         <span>0704 011 9765 &middot; Sales</span

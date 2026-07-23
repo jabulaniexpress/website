@@ -13,6 +13,9 @@ export default defineConfig({
                         import.meta.url,
                     ),
                 ),
+                partners: fileURLToPath(
+                    new URL("./partners/index.html", import.meta.url),
+                ),
             },
         },
     },
